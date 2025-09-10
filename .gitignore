@@ -1,0 +1,11 @@
+*.zip
+*.pyc
+*.jpg
+*.png
+*.jpeg
+__pycache__
+_DS_Store
+*.npz
+*.sh
+
+!result.jpg
